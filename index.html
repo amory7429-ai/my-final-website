@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Elite Signature | Final Professional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="custom-cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <div class="menu-btn" onclick="toggleMenu()">MENU</div>
+    <div class="menu-box" id="fullMenu">
+        <ul><li>BRANDING</li><li>MEDIA PRODUCTION</li><li>WEB DEVELOPMENT</li></ul>
+    </div>
+
+    <header class="hero">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="background.mp4" type="video/mp4">
+        </video>
+        <div class="brand-container">
+            <h1 class="brand-name">ELITE</h1>
+            <h1 class="brand-signature">SIGNATURE</h1>
+        </div>
+    </header>
+
+    <section class="stats fade-in-section">
+        <div class="stats-grid parallax-stats">
+            <div class="stat-card"><h2 class="counter" data-target="750">0</h2><p>Brands</p></div>
+            <div class="stat-card"><h2 class="counter" data-target="20">0</h2><p>Industries</p></div>
+            <div class="stat-card"><h2 class="counter" data-target="1000">0</h2><p>Strategies</p></div>
+            <div class="stat-card"><h2 class="counter" data-target="10000">0</h2><p>Media</p></div>
+        </div>
+    </section>
+
+    <section class="about-us fade-in-section">
+        <div class="about-container">
+            <h2>ABOUT US</h2>
+            <p>With four decades of unparalleled mastery, Elite Signature stands as the vanguard of digital transformation. We don't just build websites; we engineer legacies.</p>
+        </div>
+    </section>
+
+    <section class="faq-section fade-in-section">
+        <div class="faq-container">
+            <h2 class="section-title">FAQ</h2>
+            <div class="faq-grid">
+                <div class="faq-card" onclick="toggleFaq(this)"><h3>What makes your agency different? <span>+</span></h3><p class="faq-content">We combine strategic depth with creative excellence.</p></div>
+                <div class="faq-card" onclick="toggleFaq(this)"><h3>How long until I see results? <span>+</span></h3><p class="faq-content">Most clients notice improvements within 3-6 weeks.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sample-projects fade-in-section">
+        <h2 class="section-title">Sample Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card"><div class="project-img p1"></div><h3>BRANDING</h3></div>
+            <div class="project-card"><div class="project-img p2"></div><h3>MEDIA</h3></div>
+            <div class="project-card"><div class="project-img p3"></div><h3>WEB DEV</h3></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-columns">
+            <div class="f-col"><h3>EXPLORE</h3><p>About</p><p>Blogs</p><p>Contact</p><p>Terms and Conditions</p></div>
+            <div class="f-col"><h3>CONTACT</h3><p>info@signature.com.eg</p><p>01100623183</p><p>12 Tahir St, Sheraton, Cairo</p></div>
+            <div class="f-col"><h3>INTERESTED</h3><p>Web development</p><p>Branding</p><p>Media Production</p></div>
+        </div>
+        <div class="signature-footer" onclick="this.classList.toggle('active')">SIGNATURE</div>
+    </footer>
+
+    <div class="whatsapp-container">
+        <a href="https://wa.me/201100623183" target="_blank" class="whatsapp-btn">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+            <span>Contact Us</span>
+        </a>
+        <div class="close-whatsapp" onclick="this.parentElement.style.display='none'">X</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+* { cursor: none !important; margin: 0; padding: 0; box-sizing: border-box; }
+body { background-color: #0b0b0b; color: white; font-family: sans-serif; overflow-x: hidden; }
+.fade-in-section { opacity: 0; transform: translateY(50px); transition: all 1s ease-out; }
+.fade-in-section.is-visible { opacity: 1; transform: translateY(0); }
+.custom-cursor { width: 10px; height: 10px; background: #f4d03f; position: fixed; border-radius: 50%; pointer-events: none; z-index: 99999; }
+.cursor-follower { width: 30px; height: 30px; border: 2px solid #000; background: rgba(244, 208, 63, 0.3); position: fixed; border-radius: 50%; pointer-events: none; z-index: 99998; transition: transform 0.1s; }
+.menu-btn { position: fixed; top: 20px; left: 20px; color: #f4d03f; font-weight: bold; cursor: pointer; z-index: 1000; padding: 20px; }
+.menu-box { display: none; position: fixed; top: 70px; left: 20px; border: 2px solid #f4d03f; background: #000; padding: 20px; z-index: 1000; }
+.brand-name { font-size: 8rem; color: #f4d03f; animation: glow 1.5s infinite alternate; text-align: center; }
+.brand-signature { font-size: 5rem; color: #fff; animation: glow-white 1.5s infinite alternate; text-align: center; }
+.stats { perspective: 1000px; }
+.stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); padding: 50px 10%; gap: 20px; transition: transform 0.1s ease-out; transform-style: preserve-3d; }
+.stat-card { background: #000; border: 1px solid #333; padding: 40px; text-align: center; }
+.counter { color: #f4d03f; font-size: 3rem; }
+.about-container { background: #000; border: 2px solid #f4d03f; padding: 50px; border-radius: 15px; margin: 50px 10%; text-align: center; }
+.faq-section { padding: 50px 10%; }
+.faq-card { background: #000; border: 1px solid #333; padding: 20px; margin-bottom: 10px; cursor: pointer; }
+.faq-content { display: none; color: #aaa; margin-top: 15px; border-top: 1px solid #333; padding-top: 10px; }
+.projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; padding: 50px 10%; }
+.project-img { height: 300px; background: #333; border: 2px solid #333; transition: 0.5s; filter: grayscale(50%); }
+.project-card:hover .project-img { filter: grayscale(0%); transform: scale(1.05); border-color: #f4d03f; }
+.p1 { background: url('p1.jpg') center/cover !important; } .p2 { background: url('p2.jpg') center/cover !important; } .p3 { background: url('p3.jpg') center/cover !important; }
+.contact-section { display: flex; padding: 80px 10%; gap: 50px; }
+.contact-left h2 { font-size: 3rem; } .contact-left h2 span { color: #f4d03f; }
+.contact-right { width: 50%; }
+.input-row { display: flex; gap: 10px; margin-bottom: 15px; }
+input, select, textarea { width: 100%; padding: 15px; background: #000; border: 1px solid #333; color: white; border-radius: 5px; }
+textarea { height: 100px; }
+button { background: #f4d03f; border: none; padding: 15px 30px; cursor: pointer; font-weight: bold; }
+@keyframes glow { from { text-shadow: 0 0 10px #f4d03f; } to { text-shadow: 0 0 30px #f4d03f; } }
+@keyframes glow-white { from { text-shadow: 0 0 10px #fff; } to { text-shadow: 0 0 20px #fff, 0 0 30px #f4d03f; } }
+.hero { height: 100vh; display: flex; justify-content: center; align-items: center; position: relative; overflow: hidden; }
+.hero-video { position: absolute; width: 100%; height: 100%; object-fit: cover; z-index: -1; }
+.whatsapp-container { position: fixed; bottom: 30px; right: 30px; z-index: 9999; display: flex; align-items: center; gap: 10px; }
+.whatsapp-btn { display: flex; align-items: center; gap: 10px; background-color: #f4d03f; color: #000; padding: 10px 20px; border-radius: 30px; text-decoration: none; font-weight: bold; box-shadow: 0 4px 10px rgba(0,0,0,0.3); transition: transform 0.3s; }
+.whatsapp-btn:hover { transform: scale(1.05); }
+.whatsapp-btn img { width: 25px; height: 25px; }
+.close-whatsapp { background: #000; color: #fff; width: 25px; height: 25px; border-radius: 50%; display: flex; justify-content: center; align-items: center; cursor: pointer; font-size: 14px; border: 1px solid #f4d03f; }
+.footer { padding: 50px 10%; background: #050505; border-top: 1px solid #333; }
+.footer-columns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-bottom: 50px; }
+.f-col h3 { color: #f4d03f; margin-bottom: 20px; }
+.f-col p { color: #aaa; margin-bottom: 10px; cursor: pointer; }
+.signature-footer { font-size: 8rem; font-weight: bold; color: #333; text-align: center; cursor: pointer; transition: 0.5s; letter-spacing: 10px; }
+.signature-footer.active { color: #f4d03f; text-shadow: 0 0 50px #f4d03f; }
